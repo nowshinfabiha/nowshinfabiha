@@ -38,12 +38,6 @@
 ![Xcode](https://img.shields.io/badge/-Xcode-147EFB?style=flat&logo=xcode&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/-Kotlin%20(Learning)-7F52FF?style=flat&logo=kotlin&logoColor=white)
 
-**Architecture & State Management:**  
-Clean Architecture, MVC, GetX, Riverpod, go_router
-
-**Integrations & Services:**  
-REST APIs, WebSocket, JWT Authentication, Firebase (FCM, Realtime Database), Google Maps SDK, SSLCommerz, Stripe, AI Chatbot
-
 **Web Development:**  
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -60,14 +54,14 @@ REST APIs, WebSocket, JWT Authentication, Firebase (FCM, Realtime Database), Goo
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 **AI & Machine Learning:**  
-YOLOv8 (Object Detection), CNNs (ResNet50, EfficientNetB0, VGG19), Random Forest, LightGBM, SVM
-
-**AI-Powered Development Tools:**  
-![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/-OpenAI%20Codex-412991?style=flat&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-CC785C?style=flat&logo=claude&logoColor=white)
-
-Used for coding, debugging, code optimization, and problem-solving.
+![YOLOv8](https://img.shields.io/badge/-YOLOv8-111F68?style=flat&logo=ultralytics&logoColor=white)
+![CNN](https://img.shields.io/badge/-CNN-6A1B9A?style=flat)
+![ResNet50](https://img.shields.io/badge/-ResNet50-00599C?style=flat)
+![EfficientNet](https://img.shields.io/badge/-EfficientNetB0-00A98F?style=flat)
+![VGG19](https://img.shields.io/badge/-VGG19-FF6F00?style=flat)
+![Random Forest](https://img.shields.io/badge/-Random%20Forest-228B22?style=flat)
+![LightGBM](https://img.shields.io/badge/-LightGBM-9ACD32?style=flat)
+![SVM](https://img.shields.io/badge/-SVM-4479A1?style=flat)
 
 **Database & Development Tools:**  
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
