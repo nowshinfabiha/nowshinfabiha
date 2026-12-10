@@ -20,7 +20,7 @@
 - 🎓 Completed my B.Sc. in **Software Engineering** at **Noakhali Science and Technology University (NSTU)**
 - 📱 Working as a **Flutter Developer**, building cross-platform mobile apps
 - 🧩 Practicing problem solving on [CodeChef](https://www.codechef.com/users/fabiha_ibnat)
-- 🌐 Portfolio and past work: [[Portfolio](https://nowshinfabihaportfolio.netlify.app/)](https://nowshinfabihaportfolio.netlify.app/)
+- 🌐 Portfolio and past work: [[Portfolio]](https://nowshinfabihaportfolio.netlify.app/)
 - 📫 Open to **internships, junior and freelance roles**: ibnatnstu@gmail.com
 
 ---
